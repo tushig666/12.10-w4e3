@@ -2,227 +2,412 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cafe KOMOREBI（カフェ こもれび）</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.8;
+      color: #3d2e24;
+      background-color: #faf6f0;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #5c4033;
+      color: #fffdf9;
+      text-align: center;
+      padding: 40px 20px 25px;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+    }
+    header p {
+      margin: 5px 0;
+      font-size: 1rem;
+      color: #f0e4d7;
+    }
+    nav {
+      background-color: #463026;
+      padding: 12px 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #fffdf9;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+      color: #e6ccb2;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    section {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(61, 46, 36, 0.08);
+    }
+    h2 {
+      color: #5c4033;
+      border-bottom: 2px solid #d4a373;
+      padding-bottom: 8px;
+      margin-top: 0;
+      font-size: 1.5rem;
+    }
+    h3 {
+      color: #6f4e37;
+      margin-top: 28px;
+      font-size: 1.2rem;
+    }
+    img, video {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      margin: 15px 0;
+    }
+    .image-row {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 15px 0;
+    }
+    .image-row img {
+      width: calc(50% - 8px);
+      min-width: 250px;
+      margin: 0;
+      object-fit: cover;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0 25px;
+    }
+    th, td {
+      border: 1px solid #e0d5c8;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #f3eae0;
+      color: #4a3525;
+      font-weight: bold;
+    }
+    tr:nth-child(even) {
+      background-color: #fcfaf7;
+    }
+    .staff-card {
+      border-top: 1px solid #eee4d8;
+      padding-top: 20px;
+      margin-top: 20px;
+    }
+    .staff-card:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+    a {
+      color: #8b5a2b;
+    }
+    a:hover {
+      color: #5c4033;
+    }
+    footer {
+      background-color: #5c4033;
+      color: #f0e4d7;
+      text-align: center;
+      padding: 25px 20px;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>Cafe KOMOREBI（カフェ こもれび）</h1>
-  <p>日常に、ちょっとした余白を。</p>
-  <p>木のぬくもりと、香り豊かなコーヒー。あなたの毎日に、心ほどけるひとときを。</p>
-  
-  <img src="images/ogasuta458A7704_TP_V.jpg" alt="木のぬくもりを感じるCafe KOMOREBIの落ち着いた店内" width="600">
-  
-  <p>Cafe KOMOREBIは、日々の忙しさから少し離れ、自分らしい時間を過ごしていただくための小さなカフェです。</p>
-  <p>木のぬくもりを感じる店内には、窓からやわらかな光が差し込み、淹れたてのコーヒーの香りが広がります。厳選したコーヒー豆を使った一杯と、手作りのスイーツ、季節の食材を使った軽食をご用意しています。</p>
-  <p>読書を楽しむひとりの時間、友人とのおしゃべり、仕事の合間の休憩など、さまざまなシーンでお気軽にご利用ください。お客様一人ひとりにとって、何度でも帰ってきたくなるような場所でありたいと考えています。</p>
 
-  <h2>店舗の特徴・こだわり</h2>
-  <ul>
-    <li>
-      <strong>香りを楽しむ、こだわりのコーヒー</strong><br>
-      世界各地から選び抜いたコーヒー豆を使用しています。豆の個性を引き出す焙煎と丁寧なハンドドリップによって、香りと味わいのバランスが取れた一杯をお届けします。当店オリジナルの「こもれびブレンド」は、ほどよい苦味とやさしい甘みが特徴です。
-    </li>
-    <li>
-      <strong>木のぬくもりを感じる空間</strong><br>
-      木目を基調としたインテリアと落ち着いた照明が特徴の店内。ゆったりとしたテーブル席と、ひとりでも気軽に利用できるカウンター席をご用意しています。
-    </li>
-    <li>
-      <strong>毎日食べたくなる手作りスイーツ</strong><br>
-      チーズケーキやガトーショコラ、マフィンなど、コーヒーとの相性を考えたスイーツをご用意しています。季節ごとに変わる限定メニューも楽しみのひとつです。
-    </li>
-    <li>
-      <strong>季節を感じるランチ</strong><br>
-      旬の野菜を取り入れたサンドイッチやパスタなど、体にも心にもうれしいランチメニューをご提供しています。ランチタイムにはお得なドリンクセットもご利用いただけます。
-    </li>
-    <li>
-      <strong>自分らしい時間を過ごせる場所</strong><br>
-      無料Wi-Fiと一部のカウンター席に電源をご用意しています。読書や勉強、ちょっとしたデスクワークにもご利用ください。店内の本棚には旅行記や写真集などが並び、自由に閲覧できます。
-    </li>
-    <li>
-      <strong>環境への小さな取り組み</strong><br>
-      マイタンブラーの利用を推奨し、食品ロスの削減や環境に配慮した包装資材の採用など、私たちにできることから取り組んでいます。
-    </li>
-  </ul>
+  <header>
+    <h1>Cafe KOMOREBI（カフェ こもれび）</h1>
+    <p>日常に、ちょっとした余白を。</p>
+    <p>木のぬくもりと、香り豊かなコーヒー。あなたの毎日に、心ほどけるひとときを。</p>
+  </header>
 
-  <h2>メニュー・価格</h2>
-  <p>表示価格はすべて税込です。</p>
+  <nav>
+    <a href="#about">コンセプト</a>
+    <a href="#features">店舗の特徴</a>
+    <a href="#menu">メニュー</a>
+    <a href="#service">設備・サービス</a>
+    <a href="#staff">スタッフ紹介</a>
+    <a href="#news">お知らせ</a>
+    <a href="#access">店舗情報・アクセス</a>
+  </nav>
 
-  <h3>COFFEE — コーヒー</h3>
-  <img src="images/ogasuta458A8143_TP_V.jpg" alt="丁寧に入れられたハンドドリップコーヒー" width="300">
-  <img src="images/ogasuta458A8165_TP_V.jpg" alt="ハートのラテアートが描かれたカフェラテ" width="300">
-  <table border="1">
-    <tr>
-      <th>メニュー</th>
-      <th>価格</th>
-      <th>商品紹介</th>
-    </tr>
-    <tr><td>こもれびブレンド</td><td>480円</td><td>苦味と甘みのバランスが取れたオリジナルブレンド</td></tr>
-    <tr><td>アメリカンコーヒー</td><td>480円</td><td>すっきりとした軽やかな味わい</td></tr>
-    <tr><td>アイスコーヒー</td><td>500円</td><td>豆の香りとコクを楽しめる冷たいコーヒー</td></tr>
-    <tr><td>エスプレッソ</td><td>420円</td><td>コーヒーの旨みを凝縮した一杯</td></tr>
-    <tr><td>カフェラテ</td><td>580円</td><td>エスプレッソとミルクのまろやかな味わい</td></tr>
-    <tr><td>カプチーノ</td><td>580円</td><td>ふんわりとしたミルクフォーム</td></tr>
-    <tr><td>カフェモカ</td><td>620円</td><td>コーヒーとチョコレートの豊かな風味</td></tr>
-    <tr><td>キャラメルラテ</td><td>650円</td><td>香ばしいキャラメルの甘い香り</td></tr>
-    <tr><td>デカフェコーヒー</td><td>550円</td><td>カフェインを控えたい方にもおすすめ</td></tr>
-    <tr><td>本日のシングルオリジン</td><td>650円</td><td>産地ごとの個性を楽しめる日替わりコーヒー</td></tr>
-  </table>
+  <main>
+    <section id="about">
+      <h2>Cafe KOMOREBIについて</h2>
+      <img src="images/ogasuta458A7704_TP_V.jpg" alt="木のぬくもりを感じるCafe KOMOREBIの落ち着いた店内">
+      <p>Cafe KOMOREBIは、日々の忙しさから少し離れ、自分らしい時間を過ごしていただくための小さなカフェです。</p>
+      <p>木のぬくもりを感じる店内には、窓からやわらかな光が差し込み、淹れたてのコーヒーの香りが広がります。厳選したコーヒー豆を使った一杯と、手作りのスイーツ、季節の食材を使った軽食をご用意しています。</p>
+      <p>読書を楽しむひとりの時間、友人とのおしゃべり、仕事の合間の休憩など、さまざまなシーンでお気軽にご利用ください。お客様一人ひとりにとって、何度でも帰ってきたくなるような場所でありたいと考えています。</p>
+    </section>
 
-  <h3>TEA &amp; DRINKS — 紅茶・その他</h3>
-  <table border="1">
-    <tr>
-      <th>メニュー</th>
-      <th>価格</th>
-      <th>商品紹介</th>
-    </tr>
-    <tr><td>ダージリンティー</td><td>500円</td><td>華やかな香りとすっきりした後味</td></tr>
-    <tr><td>アールグレイ</td><td>500円</td><td>ベルガモットの爽やかな香り</td></tr>
-    <tr><td>ロイヤルミルクティー</td><td>600円</td><td>紅茶とミルクの濃厚な味わい</td></tr>
-    <tr><td>抹茶ラテ</td><td>650円</td><td>抹茶のほろ苦さとミルクのやさしい甘さ</td></tr>
-    <tr><td>ほうじ茶ラテ</td><td>620円</td><td>香ばしいほうじ茶を使用</td></tr>
-    <tr><td>ホットチョコレート</td><td>600円</td><td>濃厚でやさしい甘さ</td></tr>
-    <tr><td>自家製レモネード</td><td>580円</td><td>レモンの爽やかな酸味</td></tr>
-    <tr><td>オレンジジュース</td><td>450円</td><td>果汁100％</td></tr>
-    <tr><td>クリームソーダ</td><td>650円</td><td>どこか懐かしいカフェの定番</td></tr>
-  </table>
+    <section id="features">
+      <h2>店舗の特徴・こだわり</h2>
+      <video src="images/サイホン抽出動画.mp4" controls muted loop width="600">
+        お使いのブラウザは動画再生に対応していません。
+      </video>
+      <ul>
+        <li>
+          <strong>香りを楽しむ、こだわりのコーヒー</strong><br>
+          世界各地から選び抜いたコーヒー豆を使用しています。豆の個性を引き出す焙煎と丁寧なハンドドリップによって、香りと味わいのバランスが取れた一杯をお届けします。当店オリジナルの「こもれびブレンド」は、ほどよい苦味とやさしい甘みが特徴です。
+        </li>
+        <li>
+          <strong>木のぬくもりを感じる空間</strong><br>
+          木目を基調としたインテリアと落ち着いた照明が特徴の店内。ゆったりとしたテーブル席と、ひとりでも気軽に利用できるカウンター席をご用意しています。
+        </li>
+        <li>
+          <strong>毎日食べたくなる手作りスイーツ</strong><br>
+          チーズケーキやガトーショコラ、マフィンなど、コーヒーとの相性を考えたスイーツをご用意しています。季節ごとに変わる限定メニューも楽しみのひとつです。
+        </li>
+        <li>
+          <strong>季節を感じるランチ</strong><br>
+          旬の野菜を取り入れたサンドイッチやパスタなど、体にも心にもうれしいランチメニューをご提供しています。ランチタイムにはお得なドリンクセットもご利用いただけます。
+        </li>
+        <li>
+          <strong>自分らしい時間を過ごせる場所</strong><br>
+          無料Wi-Fiと一部のカウンター席に電源をご用意しています。読書や勉強、ちょっとしたデスクワークにもご利用ください。店内の本棚には旅行記や写真集などが並び、自由に閲覧できます。
+        </li>
+        <li>
+          <strong>環境への小さな取り組み</strong><br>
+          マイタンブラーの利用を推奨し、食品ロスの削減や環境に配慮した包装資材の採用など、私たちにできることから取り組んでいます。
+        </li>
+      </ul>
+    </section>
 
-  <h3>FOOD — お食事</h3>
-  <table border="1">
-    <tr>
-      <th>メニュー</th>
-      <th>価格</th>
-      <th>商品紹介</th>
-    </tr>
-    <tr><td>バタートースト</td><td>450円</td><td>厚切りトーストと香り豊かなバター</td></tr>
-    <tr><td>ハニートースト</td><td>580円</td><td>はちみつをたっぷり使ったトースト</td></tr>
-    <tr><td>クロワッサンサンド</td><td>780円</td><td>ハムと野菜をサンド</td></tr>
-    <tr><td>BLTサンドイッチ</td><td>850円</td><td>ベーコン・レタス・トマトの定番</td></tr>
-    <tr><td>チキンとアボカドのサンド</td><td>900円</td><td>チキンとアボカドの相性抜群の一品</td></tr>
-    <tr><td>こもれび特製ナポリタン</td><td>980円</td><td>昔ながらの喫茶店風ナポリタン</td></tr>
-    <tr><td>きのこのクリームパスタ</td><td>1,100円</td><td>きのこの旨みを生かしたクリームソース</td></tr>
-    <tr><td>季節の野菜カレー</td><td>1,150円</td><td>季節の野菜を使ったオリジナルカレー</td></tr>
-    <tr><td>本日のスーププレート</td><td>950円</td><td>日替わりスープ・パン・サラダ</td></tr>
-  </table>
+    <section id="menu">
+      <h2>メニュー・価格</h2>
+      <p>表示価格はすべて税込です。</p>
 
-  <h3>SWEETS — スイーツ</h3>
-  <img src="images/ogasuta458A8104_TP_V.jpg" alt="メープルシロップをかけたふわふわのパンケーキ" width="300">
-  <img src="images/ogasuta458A8136_TP_V.jpg" alt="しっとり濃厚なベイクドチーズケーキ" width="300">
-  <table border="1">
-    <tr>
-      <th>メニュー</th>
-      <th>価格</th>
-      <th>商品紹介</th>
-    </tr>
-    <tr><td>ベイクドチーズケーキ</td><td>580円</td><td>しっとり濃厚なチーズの味わい</td></tr>
-    <tr><td>ガトーショコラ</td><td>600円</td><td>カカオの香りを楽しめる大人のスイーツ</td></tr>
-    <tr><td>自家製カスタードプリン</td><td>480円</td><td>ほろ苦いカラメルと昔ながらの固めのプリン</td></tr>
-    <tr><td>シフォンケーキ</td><td>550円</td><td>ふんわり軽い口当たり</td></tr>
-    <tr><td>季節のフルーツタルト</td><td>680円</td><td>旬のフルーツを使った彩り豊かなタルト</td></tr>
-    <tr><td>メープルパンケーキ</td><td>850円</td><td>ふわふわのパンケーキとメープルシロップ</td></tr>
-    <tr><td>バニラアイスクリーム</td><td>400円</td><td>ミルクの風味豊かなアイスクリーム</td></tr>
-    <tr><td>アフォガート</td><td>580円</td><td>バニラアイスに熱いエスプレッソをかけて</td></tr>
-    <tr><td>ブルーベリーマフィン</td><td>380円</td><td>ブルーベリーと香ばしいクランブルの手作りマフィン</td></tr>
-    <tr><td>本日のマフィン</td><td>380円</td><td>季節や仕入れに合わせた日替わりマフィン</td></tr>
-  </table>
+      <h3>COFFEE — コーヒー</h3>
+      <div class="image-row">
+        <img src="images/ogasuta458A8143_TP_V.jpg" alt="丁寧に入れられたハンドドリップコーヒー">
+        <img src="images/ogasuta458A8165_TP_V.jpg" alt="ハートのラテアートが描かれたカフェラテ">
+      </div>
+      <table>
+        <tr>
+          <th>メニュー</th>
+          <th>価格</th>
+          <th>商品紹介</th>
+        </tr>
+        <tr><td>こもれびブレンド</td><td>480円</td><td>苦味と甘みのバランスが取れたオリジナルブレンド</td></tr>
+        <tr><td>アメリカンコーヒー</td><td>480円</td><td>すっきりとした軽やかな味わい</td></tr>
+        <tr><td>アイスコーヒー</td><td>500円</td><td>豆の香りとコクを楽しめる冷たいコーヒー</td></tr>
+        <tr><td>エスプレッソ</td><td>420円</td><td>コーヒーの旨みを凝縮した一杯</td></tr>
+        <tr><td>カフェラテ</td><td>580円</td><td>エスプレッソとミルクのまろやかな味わい</td></tr>
+        <tr><td>カプチーノ</td><td>580円</td><td>ふんわりとしたミルクフォーム</td></tr>
+        <tr><td>カフェモカ</td><td>620円</td><td>コーヒーとチョコレートの豊かな風味</td></tr>
+        <tr><td>キャラメルラテ</td><td>650円</td><td>香ばしいキャラメルの甘い香り</td></tr>
+        <tr><td>デカフェコーヒー</td><td>550円</td><td>カフェインを控えたい方にもおすすめ</td></tr>
+        <tr><td>本日のシングルオリジン</td><td>650円</td><td>産地ごとの個性を楽しめる日替わりコーヒー</td></tr>
+      </table>
 
-  <h3>SET MENU — セットメニュー</h3>
-  <table border="1">
-    <tr>
-      <th>メニュー</th>
-      <th>価格</th>
-      <th>内容</th>
-    </tr>
-    <tr><td>モーニングセット</td><td>680円</td><td>トースト・ゆで卵・コーヒー</td></tr>
-    <tr><td>こもれびモーニング</td><td>880円</td><td>クロワッサン・サラダ・ヨーグルト・コーヒー</td></tr>
-    <tr><td>ランチドリンクセット</td><td>＋250円</td><td>対象のお食事にドリンクを追加</td></tr>
-    <tr><td>ランチスイーツセット</td><td>＋450円</td><td>対象のお食事にミニスイーツとドリンクを追加</td></tr>
-    <tr><td>ケーキセット</td><td>950円</td><td>対象のケーキ1品とドリンク</td></tr>
-  </table>
+      <h3>TEA &amp; DRINKS — 紅茶・その他</h3>
+      <table>
+        <tr>
+          <th>メニュー</th>
+          <th>価格</th>
+          <th>商品紹介</th>
+        </tr>
+        <tr><td>ダージリンティー</td><td>500円</td><td>華やかな香りとすっきりした後味</td></tr>
+        <tr><td>アールグレイ</td><td>500円</td><td>ベルガモットの爽やかな香り</td></tr>
+        <tr><td>ロイヤルミルクティー</td><td>600円</td><td>紅茶とミルクの濃厚な味わい</td></tr>
+        <tr><td>抹茶ラテ</td><td>650円</td><td>抹茶のほろ苦さとミルクのやさしい甘さ</td></tr>
+        <tr><td>ほうじ茶ラテ</td><td>620円</td><td>香ばしいほうじ茶を使用</td></tr>
+        <tr><td>ホットチョコレート</td><td>600円</td><td>濃厚でやさしい甘さ</td></tr>
+        <tr><td>自家製レモネード</td><td>580円</td><td>レモンの爽やかな酸味</td></tr>
+        <tr><td>オレンジジュース</td><td>450円</td><td>果汁100％</td></tr>
+        <tr><td>クリームソーダ</td><td>650円</td><td>どこか懐かしいカフェの定番</td></tr>
+      </table>
 
-  <h3>SEASONAL MENU — 季節限定</h3>
-  <table border="1">
-    <tr>
-      <th>季節</th>
-      <th>メニュー</th>
-      <th>価格</th>
-    </tr>
-    <tr><td>春</td><td>さくらラテ</td><td>680円</td></tr>
-    <tr><td>春</td><td>いちごのフルーツタルト</td><td>750円</td></tr>
-    <tr><td>夏</td><td>コールドブリューコーヒー</td><td>600円</td></tr>
-    <tr><td>夏</td><td>瀬戸内レモンスカッシュ</td><td>650円</td></tr>
-    <tr><td>秋</td><td>マロンラテ</td><td>680円</td></tr>
-    <tr><td>秋</td><td>モンブラン</td><td>750円</td></tr>
-    <tr><td>冬</td><td>ジンジャーハニーラテ</td><td>680円</td></tr>
-    <tr><td>冬</td><td>濃厚ショコラケーキ</td><td>720円</td></tr>
-  </table>
-  <p>季節限定メニューは各季節のみ販売します。仕入れ状況により内容・価格が変更になる場合があります。</p>
+      <h3>FOOD — お食事</h3>
+      <table>
+        <tr>
+          <th>メニュー</th>
+          <th>価格</th>
+          <th>商品紹介</th>
+        </tr>
+        <tr><td>バタートースト</td><td>450円</td><td>厚切りトーストと香り豊かなバター</td></tr>
+        <tr><td>ハニートースト</td><td>580円</td><td>はちみつをたっぷり使ったトースト</td></tr>
+        <tr><td>クロワッサンサンド</td><td>780円</td><td>ハムと野菜をサンド</td></tr>
+        <tr><td>BLTサンドイッチ</td><td>850円</td><td>ベーコン・レタス・トマトの定番</td></tr>
+        <tr><td>チキンとアボカドのサンド</td><td>900円</td><td>チキンとアボカドの相性抜群の一品</td></tr>
+        <tr><td>こもれび特製ナポリタン</td><td>980円</td><td>昔ながらの喫茶店風ナポリタン</td></tr>
+        <tr><td>きのこのクリームパスタ</td><td>1,100円</td><td>きのこの旨みを生かしたクリームソース</td></tr>
+        <tr><td>季節の野菜カレー</td><td>1,150円</td><td>季節の野菜を使ったオリジナルカレー</td></tr>
+        <tr><td>本日のスーププレート</td><td>950円</td><td>日替わりスープ・パン・サラダ</td></tr>
+      </table>
 
-  <h2>設備・サービス</h2>
-  <table border="1">
-    <tr><th>項目</th><th>内容</th></tr>
-    <tr><td>座席数</td><td>28席（テーブル20席・カウンター8席）</td></tr>
-    <tr><td>喫煙</td><td>全席禁煙</td></tr>
-    <tr><td>Wi-Fi</td><td>無料</td></tr>
-    <tr><td>電源</td><td>一部カウンター席</td></tr>
-    <tr><td>駐車場</td><td>なし</td></tr>
-    <tr><td>テイクアウト</td><td>コーヒーおよび一部フードに対応</td></tr>
-    <tr><td>支払い</td><td>現金・クレジットカード・交通系ICカード・QRコード決済</td></tr>
-  </table>
-  <ul>
-    <li>マイタンブラー割引：対象ドリンク30円引き。</li>
-    <li>コーヒーチケット：こもれびブレンド5杯分、2,200円。</li>
-    <li>貸切利用：少人数のイベント、交流会、ワークショップなど。人数・時間帯は要相談。</li>
-    <li>混雑時には長時間の利用をご遠慮いただく場合があります。</li>
-  </ul>
+      <h3>SWEETS — スイーツ</h3>
+      <div class="image-row">
+        <img src="images/ogasuta458A8104_TP_V.jpg" alt="メープルシロップをかけたふわふわのパンケーキ">
+        <img src="images/ogasuta458A8136_TP_V.jpg" alt="しっとり濃厚なベイクドチーズケーキ">
+      </div>
+      <table>
+        <tr>
+          <th>メニュー</th>
+          <th>価格</th>
+          <th>商品紹介</th>
+        </tr>
+        <tr><td>ベイクドチーズケーキ</td><td>580円</td><td>しっとり濃厚なチーズの味わい</td></tr>
+        <tr><td>ガトーショコラ</td><td>600円</td><td>カカオの香りを楽しめる大人のスイーツ</td></tr>
+        <tr><td>自家製カスタードプリン</td><td>480円</td><td>ほろ苦いカラメルと昔ながらの固めのプリン</td></tr>
+        <tr><td>シフォンケーキ</td><td>550円</td><td>ふんわり軽い口当たり</td></tr>
+        <tr><td>季節のフルーツタルト</td><td>680円</td><td>旬のフルーツを使った彩り豊かなタルト</td></tr>
+        <tr><td>メープルパンケーキ</td><td>850円</td><td>ふわふわのパンケーキとメープルシロップ</td></tr>
+        <tr><td>バニラアイスクリーム</td><td>400円</td><td>ミルクの風味豊かなアイスクリーム</td></tr>
+        <tr><td>アフォガート</td><td>580円</td><td>バニラアイスに熱いエスプレッソをかけて</td></tr>
+        <tr><td>ブルーベリーマフィン</td><td>380円</td><td>ブルーベリーと香ばしいクランブルの手作りマフィン</td></tr>
+        <tr><td>本日のマフィン</td><td>380円</td><td>季節や仕入れに合わせた日替わりマフィン</td></tr>
+      </table>
 
-  <h2>店長・スタッフ紹介</h2>
-  <h3>店主・店長：森川 悠（もりかわ はる）</h3>
-  <img src="images/温もりのカフェで淹れるハンドドリップコーヒー-1.jpg" alt="ハンドドリップでコーヒーを淹れる店長・森川悠" width="300">
-  <p>コーヒーの抽出・店舗運営・メニュー開発を担当。座右の銘は「急がず、焦らず、丁寧に。」</p>
-  <p><strong>店主からのメッセージ：</strong>コーヒーを飲む時間が、ほんの少しでも皆様の毎日を豊かにしてくれたら。そんな思いからCafe KOMOREBIをオープンしました。特別な日だけでなく、何気ない日にも立ち寄れる場所として、皆様をお迎えできれば幸いです。</p>
+      <h3>SET MENU — セットメニュー</h3>
+      <table>
+        <tr>
+          <th>メニュー</th>
+          <th>価格</th>
+          <th>内容</th>
+        </tr>
+        <tr><td>モーニングセット</td><td>680円</td><td>トースト・ゆで卵・コーヒー</td></tr>
+        <tr><td>こもれびモーニング</td><td>880円</td><td>クロワッサン・サラダ・ヨーグルト・コーヒー</td></tr>
+        <tr><td>ランチドリンクセット</td><td>＋250円</td><td>対象のお食事にドリンクを追加</td></tr>
+        <tr><td>ランチスイーツセット</td><td>＋450円</td><td>対象のお食事にミニスイーツとドリンクを追加</td></tr>
+        <tr><td>ケーキセット</td><td>950円</td><td>対象のケーキ1品とドリンク</td></tr>
+      </table>
 
-  <h3>スイーツ担当：森川 沙紀（もりかわ さき）</h3>
-  <img src="images/花咲くケーキと温かなカフェ.jpg" alt="フルーツタルトを仕上げるスイーツ担当・森川沙紀" width="300">
-  <p>手作りスイーツや季節限定メニューの開発を担当。趣味はお菓子作りとガーデニング。店先の植物や季節の花の管理も担当している。</p>
+      <h3>SEASONAL MENU — 季節限定</h3>
+      <table>
+        <tr>
+          <th>季節</th>
+          <th>メニュー</th>
+          <th>価格</th>
+        </tr>
+        <tr><td>春</td><td>さくらラテ</td><td>680円</td></tr>
+        <tr><td>春</td><td>いちごのフルーツタルト</td><td>750円</td></tr>
+        <tr><td>夏</td><td>コールドブリューコーヒー</td><td>600円</td></tr>
+        <tr><td>夏</td><td>瀬戸内レモンスカッシュ</td><td>650円</td></tr>
+        <tr><td>秋</td><td>マロンラテ</td><td>680円</td></tr>
+        <tr><td>秋</td><td>モンブラン</td><td>750円</td></tr>
+        <tr><td>冬</td><td>ジンジャーハニーラテ</td><td>680円</td></tr>
+        <tr><td>冬</td><td>濃厚ショコラケーキ</td><td>720円</td></tr>
+      </table>
+      <p>※季節限定メニューは各季節のみ販売します。仕入れ状況により内容・価格が変更になる場合があります。</p>
+    </section>
 
-  <h3>特別スタッフ（名誉店長）：むぎ</h3>
-  <img src="images/木漏れ日と眠るむぎ.jpg" alt="木漏れ日の中で椅子の上で眠る茶トラ猫のむぎ" width="300">
-  <p>6歳のオスの茶トラ猫。店主の自宅で暮らす愛猫で、店舗の紹介写真やSNSに時々登場します。（※衛生管理上、実際の店舗には出勤していません）</p>
+    <section id="service">
+      <h2>設備・サービス</h2>
+      <table>
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>座席数</td><td>28席（テーブル20席・カウンター8席）</td></tr>
+        <tr><td>喫煙</td><td>全席禁煙</td></tr>
+        <tr><td>Wi-Fi</td><td>無料</td></tr>
+        <tr><td>電源</td><td>一部カウンター席</td></tr>
+        <tr><td>駐車場</td><td>なし</td></tr>
+        <tr><td>テイクアウト</td><td>コーヒーおよび一部フードに対応</td></tr>
+        <tr><td>支払い</td><td>現金・クレジットカード・交通系ICカード・QRコード決済</td></tr>
+      </table>
+      <ul>
+        <li>マイタンブラー割引：対象ドリンク30円引き。</li>
+        <li>コーヒーチケット：こもれびブレンド5杯分、2,200円。</li>
+        <li>貸切利用：少人数のイベント、交流会、ワークショップなど。人数・時間帯は要相談。</li>
+        <li>混雑時には長時間の利用をご遠慮いただく場合があります。</li>
+      </ul>
+    </section>
 
-  <h2>NEWS — お知らせ</h2>
-  <ul>
-    <li>2026-12-01：冬の限定ドリンクの販売を開始しました</li>
-    <li>2026-11-20：年末年始の営業について：12月30日〜1月3日は休業します</li>
-    <li>2026-11-01：コーヒーチケットの販売を開始しました</li>
-    <li>2026-10-15：店内の無料Wi-Fi環境をリニューアルしました</li>
-    <li>2026-10-01：秋の季節限定メニューが登場しました</li>
-    <li>2026-09-15：テイクアウトメニューを拡充しました</li>
-  </ul>
+    <section id="staff">
+      <h2>店長・スタッフ紹介</h2>
 
-  <h2>営業時間・アクセス・連絡先</h2>
-  <table border="1">
-    <tr><th>項目</th><th>内容</th></tr>
-    <tr><td>店舗名</td><td>Cafe KOMOREBI（カフェ こもれび）</td></tr>
-    <tr><td>所在地</td><td>東京都八王子市こもれび町2-8-10（架空住所）</td></tr>
-    <tr><td>アクセス</td><td>JR八王子駅北口より徒歩7分（架空の設定）</td></tr>
-    <tr><td>電話番号</td><td>042-XXX-XXXX（ダミー）</td></tr>
-    <tr><td>メール</td><td>info@komorebi.example.com（ダミー）</td></tr>
-    <tr><td>営業時間</td><td>9:00〜19:00</td></tr>
-    <tr><td>ラストオーダー</td><td>18:30</td></tr>
-    <tr><td>モーニング</td><td>9:00〜11:00</td></tr>
-    <tr><td>ランチ</td><td>11:00〜14:30</td></tr>
-    <tr><td>定休日</td><td>毎週水曜日</td></tr>
-  </table>
+      <div class="staff-card">
+        <h3>店主・店長：森川 悠（もりかわ はる）</h3>
+        <img src="images/温もりのカフェで淹れるハンドドリップコーヒー-1.jpg" alt="ハンドドリップでコーヒーを淹れる店長・森川悠" width="320">
+        <p>コーヒーの抽出・店舗運営・メニュー開発を担当。座右の銘は「急がず、焦らず、丁寧に。」</p>
+        <p><strong>店主からのメッセージ：</strong>コーヒーを飲む時間が、ほんの少しでも皆様の毎日を豊かにしてくれたら。そんな思いからCafe KOMOREBIをオープンしました。特別な日だけでなく、何気ない日にも立ち寄れる場所として、皆様をお迎えできれば幸いです。</p>
+      </div>
 
-  <h2>SNS・関連リンク</h2>
-  <ul>
-    <li><a href="https://komorebi.example.com/">Cafe KOMOREBI 公式Webサイト</a></li>
-    <li><a href="https://komorebi.example.com/instagram">Instagram 公式アカウント</a></li>
-    <li><a href="https://komorebi.example.com/x">X（旧Twitter）公式アカウント</a></li>
-    <li><a href="https://komorebi.example.com/line">LINE 公式アカウント</a></li>
-    <li><a href="https://komorebi.example.com/contact">お問い合わせページ</a></li>
-    <li><a href="https://komorebi.example.com/shop">オンラインショップ</a></li>
-  </ul>
+      <div class="staff-card">
+        <h3>スイーツ担当：森川 沙紀（もりかわ さき）</h3>
+        <img src="images/花咲くケーキと温かなカフェ.jpg" alt="フルーツタルトを仕上げるスイーツ担当・森川沙紀" width="320">
+        <p>手作りスイーツや季節限定メニューの開発を担当。趣味はお菓子作りとガーデニング。店先の植物や季節の花の管理も担当している。</p>
+      </div>
 
-  <p>&copy; 2026 Cafe KOMOREBI.</p>
+      <div class="staff-card">
+        <h3>特別スタッフ（名誉店長）：むぎ</h3>
+        <img src="images/木漏れ日と眠るむぎ.jpg" alt="木漏れ日の中で椅子の上で眠る茶トラ猫のむぎ" width="320">
+        <p>6歳のオスの茶トラ猫。店主の自宅で暮らす愛猫で、店舗の紹介写真やSNSに時々登場します。（※衛生管理上、実際の店舗には出勤していません）</p>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>NEWS — お知らせ</h2>
+      <ul>
+        <li>2026-12-01：冬の限定ドリンクの販売を開始しました</li>
+        <li>2026-11-20：年末年始の営業について：12月30日〜1月3日は休業します</li>
+        <li>2026-11-01：コーヒーチケットの販売を開始しました</li>
+        <li>2026-10-15：店内の無料Wi-Fi環境をリニューアルしました</li>
+        <li>2026-10-01：秋の季節限定メニューが登場しました</li>
+        <li>2026-09-15：テイクアウトメニューを拡充しました</li>
+      </ul>
+    </section>
+
+    <section id="access">
+      <h2>営業時間・アクセス・連絡先</h2>
+      <table>
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>店舗名</td><td>Cafe KOMOREBI（カフェ こもれび）</td></tr>
+        <tr><td>所在地</td><td>東京都八王子市こもれび町2-8-10（架空住所）</td></tr>
+        <tr><td>アクセス</td><td>JR八王子駅北口より徒歩7分（架空の設定）</td></tr>
+        <tr><td>電話番号</td><td>042-XXX-XXXX（ダミー）</td></tr>
+        <tr><td>メール</td><td>info@komorebi.example.com（ダミー）</td></tr>
+        <tr><td>営業時間</td><td>9:00〜19:00</td></tr>
+        <tr><td>ラストオーダー</td><td>18:30</td></tr>
+        <tr><td>モーニング</td><td>9:00〜11:00</td></tr>
+        <tr><td>ランチ</td><td>11:00〜14:30</td></tr>
+        <tr><td>定休日</td><td>毎週水曜日</td></tr>
+      </table>
+
+      <h3>SNS・関連リンク</h3>
+      <ul>
+        <li><a href="https://komorebi.example.com/">Cafe KOMOREBI 公式Webサイト</a></li>
+        <li><a href="https://komorebi.example.com/instagram">Instagram 公式アカウント</a></li>
+        <li><a href="https://komorebi.example.com/x">X（旧Twitter）公式アカウント</a></li>
+        <li><a href="https://komorebi.example.com/line">LINE 公式アカウント</a></li>
+        <li><a href="https://komorebi.example.com/contact">お問い合わせページ</a></li>
+        <li><a href="https://komorebi.example.com/shop">オンラインショップ</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Cafe KOMOREBI. All Rights Reserved.</p>
+  </footer>
+
 </body>
 </html>
